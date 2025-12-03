@@ -1,0 +1,26 @@
+Brand,Model,Generation_Name,Vehicle_Class,Production_Start_Year_US,Production_End_Year_US
+GMC,Yukon,1st gen,Full-size SUV,1992,1999
+GMC,Yukon,2nd gen,Full-size SUV,2000,2006
+GMC,Yukon,3rd gen,Full-size SUV,2007,2014
+GMC,Yukon,4th gen,Full-size SUV,2015,2020
+GMC,Yukon,5th gen,Full-size SUV,2021,present
+GMC,Yukon XL,1st gen,Extended full-size SUV,2000,2006
+GMC,Yukon XL,2nd gen,Extended full-size SUV,2007,2014
+GMC,Yukon XL,3rd gen,Extended full-size SUV,2015,2020
+GMC,Yukon XL,4th gen,Extended full-size SUV,2021,present
+GMC,Terrain,1st gen,Compact crossover,2010,2017
+GMC,Terrain,2nd gen,Compact crossover,2018,present
+GMC,Acadia,1st gen,Midsize crossover SUV,2007,2016
+GMC,Acadia,2nd gen,Midsize crossover SUV,2017,2023
+GMC,Acadia,3rd gen,Midsize crossover SUV,2024,present
+GMC,Envoy,1st gen,Midsize SUV,1998,2000
+GMC,Envoy,2nd gen,Midsize SUV,2002,2009
+GMC,Jimmy,2nd gen,Compact SUV,1995,2001
+GMC,Sierra,1st gen,Full-size pickup,1999,2006
+GMC,Sierra,2nd gen,Full-size pickup,2007,2013
+GMC,Sierra,3rd gen,Full-size pickup,2014,2018
+GMC,Sierra,4th gen,Full-size pickup,2019,present
+GMC,Canyon,1st gen,Midsize pickup,2004,2012
+GMC,Canyon,2nd gen,Midsize pickup,2015,2022
+GMC,Canyon,3rd gen,Midsize pickup,2023,present
+GMC,Savana,1st gen,Full-size van,1996,present

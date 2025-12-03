@@ -1,0 +1,56 @@
+Brand,Model,Generation_Name,Vehicle_Class,Production_Start_Year_US,Production_End_Year_US
+Ford,Fiesta,6th gen (US),Subcompact car,2011,2019
+Ford,Focus,2nd gen (NA),Compact car,2005,2011
+Ford,Focus,3rd gen (Global/US),Compact car,2012,2018
+Ford,Fusion,1st gen,Midsize sedan,2006,2012
+Ford,Fusion,2nd gen,Midsize sedan,2013,2020
+Ford,Taurus,4th gen,Full-size sedan,1996,1999
+Ford,Taurus,5th gen,Full-size sedan,2000,2007
+Ford,Taurus,6th gen,Full-size sedan,2008,2019
+Ford,Crown Victoria,2nd gen (Aero/Whale),Full-size sedan,1998,2011
+Ford,Mustang,4th gen (SN95),Sports car,1994,2004
+Ford,Mustang,5th gen (S197),Sports car,2005,2014
+Ford,Mustang,6th gen (S550),Sports car,2015,2023
+Ford,Mustang,7th gen (S650),Sports car,2024,present
+Ford,GT,1st gen,Supercar,2005,2006
+Ford,GT,2nd gen,Supercar,2017,2022
+Ford,Five Hundred,1st gen,Full-size sedan,2005,2007
+Ford,Thunderbird,11th gen,Personal luxury car,2002,2005
+Ford,C-Max,1st gen (US),Hybrid/MPV,2013,2018
+Ford,Explorer,3rd gen,Midsize SUV,2002,2005
+Ford,Explorer,4th gen,Midsize SUV,2006,2010
+Ford,Explorer,5th gen,Midsize SUV,2011,2019
+Ford,Explorer,6th gen,Midsize SUV,2020,present
+Ford,Expedition,2nd gen,Full-size SUV,2003,2006
+Ford,Expedition,3rd gen,Full-size SUV,2007,2017
+Ford,Expedition,4th gen,Full-size SUV,2018,present
+Ford,Escape,1st gen,Compact SUV,2001,2007
+Ford,Escape,2nd gen,Compact SUV,2008,2012
+Ford,Escape,3rd gen,Compact SUV,2013,2019
+Ford,Escape,4th gen,Compact SUV,2020,present
+Ford,Edge,1st gen,Midsize crossover,2007,2014
+Ford,Edge,2nd gen,Midsize crossover,2015,2023
+Ford,Bronco,6th gen (revival),Off-road SUV,2021,present
+Ford,Bronco Sport,1st gen,Compact SUV,2021,present
+Ford,Flex,1st gen,Full-size crossover,2009,2019
+Ford,EcoSport,1st gen (US),Subcompact crossover,2018,2022
+Ford,Excursion,1st gen,Heavy-duty SUV,2000,2005
+Ford,F-150,10th gen,Full-size pickup,1997,2003
+Ford,F-150,11th gen,Full-size pickup,2004,2008
+Ford,F-150,12th gen,Full-size pickup,2009,2014
+Ford,F-150,13th gen,Full-size pickup,2015,2020
+Ford,F-150,14th gen,Full-size pickup,2021,present
+Ford,Super Duty,2nd gen,Heavy-duty pickup,1999,2007
+Ford,Super Duty,3rd gen,Heavy-duty pickup,2008,2010
+Ford,Super Duty,4th gen,Heavy-duty pickup,2011,2016
+Ford,Super Duty,5th gen,Heavy-duty pickup,2017,present
+Ford,Ranger,3rd gen (NA),Midsize pickup,1998,2012
+Ford,Ranger,4th gen (revival),Midsize pickup,2019,2023
+Ford,Ranger,5th gen,Midsize pickup,2024,present
+Ford,Maverick,1st gen,Compact pickup,2022,present
+Ford,Transit,4th gen (US),Full-size van,2015,present
+Ford,Transit Connect,1st gen (US),Compact van,2010,2013
+Ford,Transit Connect,2nd gen (US),Compact van,2014,2023
+Ford,E-Series,4th gen,Full-size van,1997,2014
+Ford,E-Series,Cutaway-only continuation,Full-size van (chassis),2015,present
+Ford,F-150 Lightning,1st gen,Electric full-size pickup,2022,present

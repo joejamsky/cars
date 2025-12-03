@@ -1,0 +1,10 @@
+Brand,Model,Generation_Name,Vehicle_Class,Production_Start_Year_US,Production_End_Year_US
+Tesla,Roadster,1st gen,Electric sports car,2008.0,2012
+Tesla,Model S,1st gen (pre-refresh),Full-size electric sedan,2012.0,2020
+Tesla,Model S,1st gen (refresh),Full-size electric sedan,2021.0,present
+Tesla,Model X,1st gen,Electric SUV,2016.0,present
+Tesla,Model 3,1st gen,Electric compact sedan,2017.0,present
+Tesla,Model Y,1st gen,Electric compact crossover,2020.0,present
+Tesla,Cybertruck,1st gen,Electric pickup truck,2023.0,present
+Tesla,Semi,1st gen,Electric semi-truck,2022.0,present
+Tesla,Roadster,2nd gen (announced),Electric sports car,,TBD

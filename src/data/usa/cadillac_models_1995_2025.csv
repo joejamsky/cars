@@ -1,0 +1,27 @@
+Brand,Model,Generation_Name,Vehicle_Class,Production_Start_Year_US,Production_End_Year_US
+Cadillac,CTS,1st gen,Midsize luxury sedan,2003,2007
+Cadillac,CTS,2nd gen,Midsize luxury sedan,2008,2013
+Cadillac,CTS,3rd gen,Midsize luxury sedan,2014,2019
+Cadillac,ATS,1st gen,Compact luxury sedan/coupe,2013,2019
+Cadillac,XTS,1st gen,Full-size luxury sedan,2013,2019
+Cadillac,STS,1st gen,Full-size luxury sedan,2005,2011
+Cadillac,DTS,1st gen,Full-size luxury sedan,2006,2011
+Cadillac,CT4,1st gen,Compact luxury sedan,2020,present
+Cadillac,CT5,1st gen,Midsize luxury sedan,2020,present
+Cadillac,CT6,1st gen,Full-size luxury sedan,2016,2020
+Cadillac,Seville,7th gen,Midsize luxury sedan,1998,2004
+Cadillac,DeVille,10th gen,Full-size luxury sedan,2000,2005
+Cadillac,Eldorado,12th gen,Luxury coupe,1992,2002
+Cadillac,Catera,1st gen,Midsize luxury sedan,1997,2001
+Cadillac,Escalade,1st gen,Full-size luxury SUV,1999,2000
+Cadillac,Escalade,2nd gen,Full-size luxury SUV,2001,2006
+Cadillac,Escalade,3rd gen,Full-size luxury SUV,2007,2014
+Cadillac,Escalade,4th gen,Full-size luxury SUV,2015,2020
+Cadillac,Escalade,5th gen,Full-size luxury SUV,2021,present
+Cadillac,SRX,1st gen,Midsize luxury SUV,2004,2009
+Cadillac,SRX,2nd gen,Midsize luxury SUV,2010,2016
+Cadillac,XT4,1st gen,Compact luxury crossover,2019,present
+Cadillac,XT5,1st gen,Midsize luxury crossover,2017,present
+Cadillac,XT6,1st gen,Three-row luxury crossover,2020,present
+Cadillac,Lyriq,1st gen,Luxury electric crossover,2023,present
+Cadillac,Celestiq,1st gen,Ultra-luxury electric sedan,2024,present

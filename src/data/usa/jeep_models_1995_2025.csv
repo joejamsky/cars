@@ -1,0 +1,20 @@
+Brand,Model,Generation_Name,Vehicle_Class,Production_Start_Year_US,Production_End_Year_US
+Jeep,Wrangler,TJ,Off-road SUV,1997,2006
+Jeep,Wrangler,JK,Off-road SUV,2007,2018
+Jeep,Wrangler,JL,Off-road SUV,2018,present
+Jeep,Grand Cherokee,WJ,Midsize SUV,1999,2004
+Jeep,Grand Cherokee,WK,Midsize SUV,2005,2010
+Jeep,Grand Cherokee,WK2,Midsize SUV,2011,2021
+Jeep,Grand Cherokee,WL,Midsize SUV,2022,present
+Jeep,Cherokee,XJ,Compact SUV,1984,2001
+Jeep,Cherokee,KJ,Compact SUV,2002,2007
+Jeep,Cherokee,KL,Compact SUV,2014,2023
+Jeep,Liberty,KJ,Compact SUV,2002,2007
+Jeep,Liberty,KK,Compact SUV,2008,2012
+Jeep,Compass,1st gen (MK),Compact crossover,2007,2017
+Jeep,Compass,2nd gen (MP),Compact crossover,2017,present
+Jeep,Patriot,1st gen,Compact crossover,2007,2017
+Jeep,Renegade,1st gen,Subcompact crossover,2015,present
+Jeep,Wagoneer,1st gen (revival),Full-size SUV,2022,present
+Jeep,Grand Wagoneer,1st gen (revival),Full-size luxury SUV,2022,present
+Jeep,Commander,1st gen,Midsize SUV,2006,2010

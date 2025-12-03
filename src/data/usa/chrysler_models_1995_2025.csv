@@ -1,0 +1,15 @@
+Brand,Model,Generation_Name,Vehicle_Class,Production_Start_Year_US,Production_End_Year_US
+Chrysler,300,1st gen,Full-size sedan,2005,2010
+Chrysler,300,2nd gen,Full-size sedan,2011,2023
+Chrysler,200,1st gen,Midsize sedan,2011,2014
+Chrysler,200,2nd gen,Midsize sedan,2015,2017
+Chrysler,Sebring,3rd gen,Midsize sedan/convertible,2001,2006
+Chrysler,Sebring,4th gen,Midsize sedan/convertible,2007,2010
+Chrysler,PT Cruiser,1st gen,Compact wagon,2001,2010
+Chrysler,Concorde,2nd gen,Full-size sedan,1998,2004
+Chrysler,LHS,2nd gen,Full-size luxury sedan,1999,2001
+Chrysler,Cirrus,1st gen,Compact/midsize sedan,1995,2000
+Chrysler,Town & Country,4th gen,Minivan,2001,2007
+Chrysler,Town & Country,5th gen,Minivan,2008,2016
+Chrysler,Pacifica,1st gen,Minivan,2017,present
+Chrysler,Voyager,revival,Minivan,2020,present
